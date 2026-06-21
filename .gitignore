@@ -1,0 +1,20 @@
+# Compiled Binaries
+pool_manager
+
+# Object Files
+*.o
+src/*.o
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS Junk Files
+.DS_Store
+Thumbs.db
